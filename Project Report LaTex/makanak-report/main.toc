@@ -1,0 +1,33 @@
+\contentsline {chapter}{Declaration of Originality}{2}{chapter*.1}%
+\contentsline {section}{Statement of Copyright}{2}{section*.2}%
+\contentsline {section}{Statement of Ethical Engagement}{2}{section*.2}%
+\contentsline {chapter}{Table of Contents}{3}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Project Proposal}{4}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Background \& Context}{4}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Problem Statement \& Research Gap}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Aim, Objectives \& Research Questions}{5}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Value \& Beneficiaries}{6}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Scope \& Deliverables}{7}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Work Packages \& Time Plan}{7}{section.1.6}%
+\contentsline {chapter}{\numberline {2}Literature Review}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Existing Approaches to Venue \& POI Recommendation Systems}{9}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Context-Aware Recommendation Systems}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Community-Generated Information \& Data Reliability}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Critical Discussion \& Research Gap}{14}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Conclusion}{15}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Methodology}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Research Approach}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Candidate Methods}{18}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Chosen Method \& Justification}{19}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Tools, Data \& Development Process}{21}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Evaluation Plan}{23}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Ethical, Legal, Social \& Professional Considerations}{25}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Risks \& Mitigation}{25}{section.3.7}%
+\contentsline {chapter}{Use of Generative AI}{27}{chapter*.4}%
+\contentsline {chapter}{References}{28}{chapter*.5}%
+\contentsline {chapter}{Appendices}{31}{appendix*.6}%
+\contentsline {section}{Appendix A\ Project Plan (Gantt Chart)}{31}{appendix.A}%
+\contentsline {section}{Appendix B\ GitHub Repository}{33}{appendix.B}%
+\contentsline {section}{Appendix C\ Ethics Application Confirmation}{33}{appendix.C}%
+\contentsfinish 

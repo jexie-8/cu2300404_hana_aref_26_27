@@ -1,0 +1,14 @@
+{
+  "latex-workshop.latex.tools": [
+    {
+      "name": "lualatex",
+      "command": "lualatex",
+      "args": ["-interaction=nonstopmode", "-halt-on-error", "-file-line-error", "-synctex=1", "%DOC%"]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    { "name": "LuaLaTeX twice", "tools": ["lualatex", "lualatex"] }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.view.pdf.viewer": "tab"
+}

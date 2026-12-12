@@ -1,0 +1,70 @@
+% =====================================================================
+\chapter{Project Plan (Gantt Chart)}\label{app:gantt}
+\begin{guidance}
+  \item Mandatory evidence of project management. Show work packages, tasks, milestones and dependencies. Edit the bars below (units are weeks) or replace with an image.
+\end{guidance}
+
+\begin{figure}[htbp]
+\centering
+\begin{ganttchart}[
+    hgrid, vgrid,
+    x unit=0.45cm, y unit chart=0.65cm,
+    title label font=\tiny,
+    bar/.append style={fill=navy!70},
+    group/.append style={fill=accent},
+    milestone/.append style={fill=accent},
+    bar label font=\footnotesize, group label font=\footnotesize\bfseries, milestone label font=\footnotesize\itshape
+  ]{1}{24}
+  \gantttitle{Week}{24}\\
+  \gantttitlelist{1,...,24}{1}\\
+  \ganttgroup{WP1 Research and ethics}{1}{5}\\
+  \ganttbar{Literature review}{1}{4}\\
+  \ganttbar{Ethics application}{2}{5}\\
+  \ganttmilestone{Ethics approved}{5}\\
+  \ganttgroup{WP2 Requirements and design}{5}{8}\\
+  \ganttbar{Requirements}{5}{6}\\
+  \ganttbar{Design}{7}{8}\\
+  \ganttgroup{WP3 Implementation}{9}{16}\\
+  \ganttbar{Sprints 1--4}{9}{16}\\
+  \ganttgroup{WP4 Testing and evaluation}{15}{20}\\
+  \ganttbar{Testing}{15}{17}\\
+  \ganttbar{Evaluation / user study}{17}{20}\\
+  \ganttgroup{WP5 Write-up}{19}{24}\\
+  \ganttbar{Final report}{19}{24}\\
+  \ganttmilestone{Submission}{24}
+\end{ganttchart}
+\caption{Project Gantt chart (placeholder timings --- edit to your plan)}
+\label{fig:gantt}
+\end{figure}
+
+% =====================================================================
+\chapter{GitHub Repository and Commit Evidence}\label{app:github}
+\begin{guidance}
+  \item Mandatory. Repository URL and a screenshot or log of commits. Code itself is NOT included in the report.
+\end{guidance}
+Repository: \githuburl
+
+% \begin{figure}[htbp]\centering
+%   \includegraphics[width=\textwidth]{figures/github-commits.png}
+%   \caption{GitHub commit history}
+% \end{figure}
+
+% =====================================================================
+\chapter{Ethics Application Confirmation}
+\ph{Application number, status and confirmation}
+
+% =====================================================================
+\chapter{Supervisor Meeting Log (optional)}
+{\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{l X X}
+\toprule
+\textbf{Date} & \textbf{Discussed} & \textbf{Agreed actions}\\
+\midrule
+\ph{ } & & \\
+\ph{ } & & \\
+\bottomrule
+\end{tabularx}}
+
+% =====================================================================
+\chapter{Group Contribution Statement (group projects only)}
+\ph{Umbrella project, your standalone component, and how it integrates with the other members' work}
